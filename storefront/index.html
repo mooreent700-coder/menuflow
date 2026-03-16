@@ -1,0 +1,60 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MenuFlow Storefront</title>
+<link rel="stylesheet" href="../assets/css/styles.css">
+<script defer src="../assets/js/shared-api.js"></script>
+<script defer src="../assets/js/storefront.js"></script>
+</head>
+<body>
+<section class="hero-image">
+  <img id="heroImage" src="">
+  <div class="hero-copy">
+    <div class="badge">Storefront</div>
+    <h1 id="heroTitle">MenuFlow</h1>
+    <p id="heroSubtitle" class="muted"></p>
+  </div>
+</section>
+
+<div class="info-strip">
+  <div class="pill">Pickup available</div>
+  <div class="pill">Fresh daily</div>
+  <div class="pill" id="slugPill">slug</div>
+</div>
+
+<div class="container">
+  <div class="row">
+    <strong>Menu</strong>
+    <div class="row">
+      <button class="btn secondary" id="langEn" type="button">English</button>
+      <button class="btn secondary" id="langEs" type="button">Español</button>
+    </div>
+  </div>
+  <div id="menuGrid" class="grid g3" style="margin-top:18px"></div>
+</div>
+
+<button class="btn sticky-cart" id="cartBtn" type="button">View Order (0)</button>
+
+<div class="modal" id="cartModal">
+  <div class="card modal-card stack">
+    <div class="row">
+      <strong>Your Order</strong>
+      <button class="btn secondary" id="closeCart" type="button">Close</button>
+    </div>
+    <div id="cartItems" class="stack"></div>
+    <div class="row">
+      <strong>Total</strong>
+      <strong id="cartTotal">$0.00</strong>
+    </div>
+    <form id="checkoutForm" class="stack">
+      <input name="customerName" placeholder="Full name" required>
+      <input name="customerPhone" placeholder="Phone" required>
+      <button class="btn" type="submit">Place Order</button>
+    </form>
+    <div id="checkoutMsg" class="muted"></div>
+  </div>
+</div>
+</body>
+</html>

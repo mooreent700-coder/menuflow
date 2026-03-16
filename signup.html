@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MenuFlow Sign Up</title>
+<link rel="stylesheet" href="assets/css/styles.css">
+<script defer src="assets/js/app.js"></script>
+<script defer src="assets/js/signup.js"></script>
+</head>
+<body>
+<div class="container" style="max-width:760px">
+  <div class="card stack" style="margin-top:30px">
+    <div class="badge">Owner Sign Up</div>
+    <h1 style="margin:0">Create your MenuFlow account</h1>
+    <form id="signupForm" class="stack">
+      <input name="fullName" placeholder="Full name" required>
+      <input name="email" type="email" placeholder="Email" required>
+      <input name="password" type="password" placeholder="Password" required>
+      <input name="businessName" placeholder="Business name" value="MenuFlow" required>
+      <input name="slug" placeholder="Business slug" value="menuflow" required>
+      <button class="btn" type="submit">Create Account</button>
+    </form>
+    <div id="signupMsg" class="muted"></div>
+    <a class="btn secondary" href="login.html">Already have an account?</a>
+  </div>
+</div>
+</body>
+</html>

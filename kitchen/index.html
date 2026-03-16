@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MenuFlow Kitchen</title>
+<link rel="stylesheet" href="../assets/css/styles.css">
+<script defer src="../assets/js/app.js"></script>
+<script defer src="../assets/js/shared-api.js"></script>
+<script defer src="../assets/js/kitchen.js"></script>
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <strong>MenuFlow</strong>
+    <nav class="links">
+      <a href="../dashboard/index.html">Overview</a>
+      <a href="../dashboard/menu.html">Menu</a>
+      <a href="../dashboard/orders.html">Orders</a>
+      <a href="index.html" class="active">Kitchen</a>
+      <a href="../storefront/index.html">Storefront</a>
+    </nav>
+    <div class="stack" style="margin-top:18px">
+      <button class="btn ghost" id="logoutBtn" type="button">Logout</button>
+    </div>
+  </aside>
+  <main class="main">
+    <div class="stack">
+      <div class="badge">Kitchen Screen</div>
+      <h1 style="margin:0">Live kitchen queue</h1>
+      <div id="kitchenList" class="grid g2"></div>
+    </div>
+  </main>
+</div>
+</body>
+</html>

@@ -1,0 +1,23 @@
+[build]
+  command = "npm install"
+  publish = "."
+  functions = "netlify/functions"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+[[redirects]]
+  from = "/dashboard"
+  to = "/dashboard/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/shop/:slug"
+  to = "/storefront/index.html?slug=:slug"
+  status = 200
+
+[[redirects]]
+  from = "/track/:slug/:order"
+  to = "/storefront/track.html?slug=:slug&order=:order"
+  status = 200
